@@ -1,0 +1,122 @@
+# 🧹 Data Wrangling Project – Oil Prices & Big Tech Stocks
+
+## Project Overview
+In this project, the skills acquired from the **Advanced Data Wrangling** course are applied to gather, assess, clean, and analyze real-world data using Python and its data-focused libraries.
+
+Two related datasets were collected using different data-gathering methods, then assessed both programmatically and visually across multiple dimensions of **data quality** and **data structure (tidiness)**.  
+A systematic cleaning strategy was implemented to address identified issues, after which the cleaned data was stored and organized for analysis.  
+Finally, the datasets were combined to answer a research question through **Exploratory Data Analysis (EDA)** and visualizations.
+
+---
+
+## <div align="center">Investigating Oil Prices and Big Tech Companies in the Stock Market</div>
+
+<p align="center">
+  <strong>Time Period:</strong> 2005-01-01 to 2023-12-31
+</p>
+
+<p align="center">
+  <strong>Author:</strong> Haneen Habash — Data Analyst
+</p>
+
+---
+
+## Problem Statement
+This project aims to explore the relationship between **global oil price movements** and the **stock market performance of major Big Tech companies**.  
+By combining historical oil price data with stock price data, the analysis seeks to understand whether changes in energy prices are associated with trends or fluctuations in the technology sector over time.
+
+---
+
+## Datasets Description
+
+### Dataset 1: Oil Prices
+- Description: Historical crude oil prices over time.
+- Key Variables: Date, Oil Price (USD).
+- Source: U.S. Energy Information Administration (EIA).
+- Link: https://www.eia.gov
+
+### Dataset 2: Big Tech Stock Market Data
+- Description: Historical stock price data for major technology companies (e.g., Apple, Microsoft, Google, Amazon).
+- Key Variables: Date, Open, Close, Adjusted Close, Volume.
+- Source: Yahoo Finance.
+- Link: https://finance.yahoo.com
+
+The datasets share a **common time-based variable (Date)**, which allows them to be merged for analysis.
+
+---
+
+## Data Gathering Methods
+Two different data-gathering techniques were used to meet project requirements:
+
+- **Programmatic download / API-based retrieval** for stock market data.
+- **Manual or programmatic download** of oil price data from an official open data source.
+
+Each dataset was selected intentionally due to the presence of real-world data quality and tidiness issues.
+
+---
+
+## Data Quality Assessment
+The datasets were assessed based on the following data quality pillars:
+
+- **Completeness:** Missing values in key variables.
+- **Validity:** Incorrect data types and date formats.
+- **Accuracy:** Values that required verification against real-world expectations.
+- **Consistency:** Inconsistencies within and across datasets.
+- **Uniqueness:** Duplicate records that could distort analysis results.
+
+---
+
+## Data Tidiness Issues
+The datasets were evaluated using tidy data principles:
+
+1. Each variable forms a column.
+2. Each observation forms a row.
+3. Each type of observational unit forms a table.
+
+### Identified Tidiness Issues:
+- A single observation was spread across multiple tables, requiring dataset merging.
+- Structural inconsistencies in column organization and naming conventions.
+
+---
+
+## Data Cleaning Process
+To resolve the identified issues, the following steps were performed:
+
+- Handling missing values appropriately.
+- Converting variables to correct data types.
+- Removing duplicate records.
+- Standardizing column names and formats.
+- Restructuring data to follow tidy data principles.
+- Merging datasets using a shared key.
+
+---
+
+
+---
+
+## Exploratory Data Analysis (EDA)
+Exploratory analysis was conducted to:
+
+- Summarize key statistics.
+- Visualize trends over time.
+- Examine relationships between oil prices and stock market performance.
+- Answer the research question using descriptive statistics and visualizations.
+
+Charts and plots were created using Python visualization libraries to support findings.
+
+---
+
+## Tools & Libraries Used
+- Python  
+- Jupyter Notebook  
+- Pandas  
+- NumPy  
+- Matplotlib  
+- Seaborn  
+- Requests / API tools  
+
+---
+
+
+
+
